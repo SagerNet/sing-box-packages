@@ -1,0 +1,30 @@
+Package: io.nekohasekai.sfajb
+Name: sing-box JB
+Version: 1.14.11
+Architecture: iphoneos-arm64
+Installed-Size: 141476
+Description: The universal proxy platform.
+Maintainer: nekohasekai
+Author: nekohasekai
+Section: Applications
+Depends: firmware (>= 15.0)
+Icon: https://packages.sagernet.org/ios/CydiaIcon.png
+Filename: https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFI-1.14.11-iphoneos-arm64.deb
+Size: 30519428
+SHA256: 80b477d079ab58c6ab5208b0905c005a097154a233c62e5722831ac88554ca6f
+
+Package: io.nekohasekai.sfajb
+Name: sing-box JB
+Version: 1.14.11
+Architecture: iphoneos-arm64e
+Installed-Size: 141476
+Description: The universal proxy platform.
+Maintainer: nekohasekai
+Author: nekohasekai
+Section: Applications
+Depends: firmware (>= 15.0)
+Icon: https://packages.sagernet.org/ios/CydiaIcon.png
+Filename: https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFI-1.14.11-iphoneos-arm64e.deb
+Size: 30509452
+SHA256: ca066fb939f9755011959b1ba9d5a103f0db9d9c6561c150f0dc59a874a64fec
+

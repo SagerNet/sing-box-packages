@@ -1,0 +1,34 @@
+Package: sing-box
+Version: 1.14.11
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: armhf
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 72769
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Filename: pool/v1.14.11/sing-box_1.14.11_linux_armhf.deb
+Size: 28500434
+SHA256: 03ea2667be818987e2469f6735b3dc937d2b7303efa6b51103eab2e6f8de8518
+
+Package: sing-box-testing
+Version: 1.15.0~beta.6
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: armhf
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 62251
+Conflicts: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Filename: pool/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armhf.deb
+Size: 24985304
+SHA256: c57d056a64a59e5a66b1f6d6d51f23cb77ef4a2a0a15241207ab499c33e5ea7e
+

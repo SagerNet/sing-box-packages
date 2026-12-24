@@ -1,0 +1,72 @@
+Package: sfl
+Version: 1.14.11
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: amd64
+Maintainer: 世界 <i@sekai.icu>
+Installed-Size: 369492
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, pkexec
+Recommends: libappindicator3-1
+Section: net
+Priority: optional
+Homepage: https://github.com/sagernet/sing-box-for-desktop
+Description: The universal proxy platform
+  Windows and Linux client for sing-box, the universal proxy platform.
+Filename: pool/v1.14.11/SFL-1.14.11-amd64.deb
+Size: 119265466
+SHA256: 67acec9eafa52090eda7c9716d42110163803b7e14052c983e9b4b799d8d3289
+
+Package: sing-box
+Version: 1.14.11
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: amd64
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 82575
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Filename: pool/v1.14.11/sing-box_1.14.11_linux_amd64.deb
+Size: 30989936
+SHA256: 804509e76b4c4b5fe75cf17c016a2f9849233f0482811e86a99097be678653e6
+
+Package: sfl-testing
+Version: 1.15.0~beta.6
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: amd64
+Maintainer: 世界 <i@sekai.icu>
+Installed-Size: 358791
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, pkexec, libgbm1, libasound2t64 | libasound2
+Conflicts: sfl, sfl-beta, sfl-testing, sfl-oldstable
+Recommends: libappindicator3-1
+Section: net
+Priority: optional
+Homepage: https://github.com/sagernet/sing-box-for-desktop
+Description: The universal proxy platform
+  Linux client for sing-box, the universal proxy platform.
+Replaces: sfl, sfl-beta, sfl-testing, sfl-oldstable
+Filename: pool/v1.15.0-beta.6/SFL-1.15.0-beta.6-amd64.deb
+Size: 117269390
+SHA256: 5b0957901082b780e78053aac128bbfa686fe302d5d7f4ef9e2cd364908ed6b6
+
+Package: sing-box-testing
+Version: 1.15.0~beta.6
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: amd64
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 70563
+Conflicts: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Filename: pool/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_amd64.deb
+Size: 27196176
+SHA256: 8bc9cc421630a6e21a479b32d4b744c1393461741c323b8da9a672b99f659ec6
+

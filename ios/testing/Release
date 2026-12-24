@@ -1,0 +1,11 @@
+Origin: SagerNet
+Label: SagerNet
+Suite: testing
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: sing-box for jailbroken iOS
+Date: Thu, 24 Dec 2026 10:40:06 +0000
+SHA256:
+ 5de56619d0b9bfe86b73e68d7b60e765c883b79a933a2bb759f93f72017380f1 1042 Packages

@@ -1,0 +1,1171 @@
+{
+  "tag_name": "v1.15.0-beta.6",
+  "draft": false,
+  "prerelease": true,
+  "html_url": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.6",
+  "body": "## :memo: Release Notes\n\n* Fixes and improvements\n",
+  "assets": [
+    {
+      "name": "SFA-1.15.0-beta.6-arm64-v8a.apk",
+      "size": 35364548,
+      "digest": "sha256:637f6dc1f1212c69842ee74e0586a22f738f89828fc5940803cee580ca35f6c9",
+      "updated_at": "2026-12-24T10:34:23Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-arm64-v8a.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-armeabi-v7a.apk",
+      "size": 35516370,
+      "digest": "sha256:8b02865b267086e1fcafdb29d54a861639e8c8af602197baff63559fa08fdf66",
+      "updated_at": "2026-12-24T10:34:25Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-armeabi-v7a.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-legacy-android-5-arm64-v8a.apk",
+      "size": 30376169,
+      "digest": "sha256:d23f448f6f9406b150df44d32fc2d5d31e6c02ef4c25680e28b5bfd88259b271",
+      "updated_at": "2026-12-24T10:32:50Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-legacy-android-5-arm64-v8a.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-legacy-android-5-armeabi-v7a.apk",
+      "size": 31069529,
+      "digest": "sha256:4ae592ac54733d9109f1b733db1d7fb7d7e464e423369efa2d13973a44014416",
+      "updated_at": "2026-12-24T10:35:39Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-legacy-android-5-armeabi-v7a.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-legacy-android-5-universal.apk",
+      "size": 98612971,
+      "digest": "sha256:34e151909bf69cb4c43cf16734a0c55d1ea0530c227a549c84f022a8167ad12f",
+      "updated_at": "2026-12-24T10:35:34Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-legacy-android-5-universal.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-legacy-android-5-x86.apk",
+      "size": 32805524,
+      "digest": "sha256:7ed43c7d8be601c51085f8e6ae2ba68fa4f99dc62511bfe11a1ff8d46ea0c814",
+      "updated_at": "2026-12-24T10:35:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-legacy-android-5-x86.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-legacy-android-5-x86_64.apk",
+      "size": 32154871,
+      "digest": "sha256:f2e8811d9fcd21bfc67218054a92b7340e794c39e2b018906fe9a87732c2b183",
+      "updated_at": "2026-12-24T10:32:37Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-legacy-android-5-x86_64.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-universal.apk",
+      "size": 117935993,
+      "digest": "sha256:530043b35aad2159397b750fbc073bd3a8bdd9a4229d2689e6642f7e97a9931a",
+      "updated_at": "2026-12-24T10:32:54Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-universal.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-x86.apk",
+      "size": 38383730,
+      "digest": "sha256:04318e9127b1337f3d213da71122171c02110342da66a102685e0cf981d184b3",
+      "updated_at": "2026-12-24T10:32:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-x86.apk"
+    },
+    {
+      "name": "SFA-1.15.0-beta.6-x86_64.apk",
+      "size": 37289099,
+      "digest": "sha256:368aefe7b885bf4a15ae1bec18322628523ff43379a7d2eec998de98c0c7b527",
+      "updated_at": "2026-12-24T10:32:39Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-1.15.0-beta.6-x86_64.apk"
+    },
+    {
+      "name": "SFA-version-metadata.json",
+      "size": 61,
+      "digest": "sha256:a875d5f46f1c66ee8a051e98789b594a5ac470cb7ef790111d9be8095af60768",
+      "updated_at": "2026-12-24T10:32:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFA-version-metadata.json"
+    },
+    {
+      "name": "SFI-1.15.0-beta.6-iphoneos-arm64.deb",
+      "size": 27778304,
+      "digest": "sha256:e1d35e35bfb549e152f2f0f91cf71e4d0d95b36b6621a4af8e85fd11947a6054",
+      "updated_at": "2026-12-24T10:32:40Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFI-1.15.0-beta.6-iphoneos-arm64.deb"
+    },
+    {
+      "name": "SFI-1.15.0-beta.6-iphoneos-arm64e.deb",
+      "size": 27764992,
+      "digest": "sha256:e4cdce9c817f733e343e659835f1345c961c13d6cf997007eb540b489ad64bcd",
+      "updated_at": "2026-12-24T10:32:41Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFI-1.15.0-beta.6-iphoneos-arm64e.deb"
+    },
+    {
+      "name": "SFL-1.15.0-beta.6-aarch64.pkg.tar.zst",
+      "size": 124127291,
+      "digest": "sha256:f6a01b07be29622fa3a3db2421648f1518780e56c43b01436af96c2086668fa7",
+      "updated_at": "2026-12-24T10:33:00Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFL-1.15.0-beta.6-aarch64.pkg.tar.zst"
+    },
+    {
+      "name": "SFL-1.15.0-beta.6-aarch64.rpm",
+      "size": 109070209,
+      "digest": "sha256:b96d64115e132d2b4b4efd30e22dc144c74f2faeb864c986138141ae76c5c2a7",
+      "updated_at": "2026-12-24T10:32:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFL-1.15.0-beta.6-aarch64.rpm"
+    },
+    {
+      "name": "SFL-1.15.0-beta.6-amd64.deb",
+      "size": 117269390,
+      "digest": "sha256:5b0957901082b780e78053aac128bbfa686fe302d5d7f4ef9e2cd364908ed6b6",
+      "updated_at": "2026-12-24T10:32:52Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFL-1.15.0-beta.6-amd64.deb"
+    },
+    {
+      "name": "SFL-1.15.0-beta.6-arm64.deb",
+      "size": 109091770,
+      "digest": "sha256:861d0ddd990a5de2e451080d30d1e6435c252b6b100d0b10b6b9fef2dabae558",
+      "updated_at": "2026-12-24T10:32:54Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFL-1.15.0-beta.6-arm64.deb"
+    },
+    {
+      "name": "SFL-1.15.0-beta.6-x64.pkg.tar.zst",
+      "size": 126502701,
+      "digest": "sha256:953326491066ebd524585134c7f16795ab60b815b07694ad4686aecd41d5358d",
+      "updated_at": "2026-12-24T10:32:57Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFL-1.15.0-beta.6-x64.pkg.tar.zst"
+    },
+    {
+      "name": "SFL-1.15.0-beta.6-x86_64.rpm",
+      "size": 117253913,
+      "digest": "sha256:d09aefcbb42cb7a4bea0c2e96ecbb2da58361440731e7a5b224820da877c2ee1",
+      "updated_at": "2026-12-24T10:33:02Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFL-1.15.0-beta.6-x86_64.rpm"
+    },
+    {
+      "name": "SFM-1.15.0-beta.6-Apple.pkg",
+      "size": 43528822,
+      "digest": "sha256:5d057daac97b6851ee2d61e0be7f0822145e54b9b22bae804d4eec2aa8e38a53",
+      "updated_at": "2026-12-24T10:33:16Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFM-1.15.0-beta.6-Apple.pkg"
+    },
+    {
+      "name": "SFM-1.15.0-beta.6-Intel.pkg",
+      "size": 51128294,
+      "digest": "sha256:97a5a94c9e8d9800883d2ec225ba7d41d66e9999a6a159cc74a5cd7698f6d624",
+      "updated_at": "2026-12-24T10:33:13Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFM-1.15.0-beta.6-Intel.pkg"
+    },
+    {
+      "name": "SFM-1.15.0-beta.6-Universal.pkg",
+      "size": 91877755,
+      "digest": "sha256:ded8927d21e8498cea6fee0535fc90a4ecd8a396d173628ca54c5f179e0b016a",
+      "updated_at": "2026-12-24T10:33:02Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFM-1.15.0-beta.6-Universal.pkg"
+    },
+    {
+      "name": "SFM-1.15.0-beta.6.dSYMs.zip",
+      "size": 30123231,
+      "digest": "sha256:072e9ff5afedaefd6f65d4938a39327654be525165d64b1f413db488d52a8576",
+      "updated_at": "2026-12-24T10:33:04Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFM-1.15.0-beta.6.dSYMs.zip"
+    },
+    {
+      "name": "SFW-1.15.0-beta.6-arm64.exe",
+      "size": 38737064,
+      "digest": "sha256:740e461f37f06136560eae7a5600bea8402b6509c01ebca2d033c5e31ad6df76",
+      "updated_at": "2026-12-24T10:33:20Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFW-1.15.0-beta.6-arm64.exe"
+    },
+    {
+      "name": "SFW-1.15.0-beta.6-arm64.pdb.zip",
+      "size": 19522815,
+      "digest": "sha256:029a32bea69755e23fa7fe1a13d50dcb45e74fe9224d58f6823f569947190b2a",
+      "updated_at": "2026-12-24T10:33:04Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFW-1.15.0-beta.6-arm64.pdb.zip"
+    },
+    {
+      "name": "SFW-1.15.0-beta.6-x64.exe",
+      "size": 44028712,
+      "digest": "sha256:058d27e6223167fcff7cf558d8fbd80002c3cbfe7a6d45e819e10a972fb56578",
+      "updated_at": "2026-12-24T10:33:19Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFW-1.15.0-beta.6-x64.exe"
+    },
+    {
+      "name": "SFW-1.15.0-beta.6-x64.pdb.zip",
+      "size": 19896910,
+      "digest": "sha256:ea7613197d0f71add0d99900ecfebf9dce47dcc89d36995c9e6cc77ed80e2fb6",
+      "updated_at": "2026-12-24T10:33:09Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/SFW-1.15.0-beta.6-x64.pdb.zip"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-android-386.tar.gz",
+      "size": 23472192,
+      "digest": "sha256:76144226cf70afdc782caf506205d3340afbfd978511dd3bfb985b38c741a8e2",
+      "updated_at": "2026-12-24T10:33:14Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-android-386.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-android-amd64.tar.gz",
+      "size": 22772345,
+      "digest": "sha256:5f1523611c27504cb6a378781772e18d074953bca5729f59adaac81a62d32242",
+      "updated_at": "2026-12-24T10:33:29Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-android-amd64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-android-arm.tar.gz",
+      "size": 21665244,
+      "digest": "sha256:3cdd3196695ae92c157328aa1c6b4ea48bb9145e133b03b30a77085e838637ed",
+      "updated_at": "2026-12-24T10:33:29Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-android-arm.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-android-arm64.tar.gz",
+      "size": 20987175,
+      "digest": "sha256:b32605c9dcd0a13b7cb15e0157b744691efbb9a7d42da5c06f6517abcbf6a8e2",
+      "updated_at": "2026-12-24T10:33:18Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-android-arm64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-darwin-amd64-legacy-macos-10.13.tar.gz",
+      "size": 21094905,
+      "digest": "sha256:5d1177042289fa8f20fff8f2f3fffd13727869e7ddd100a673a8dd5e5d12215b",
+      "updated_at": "2026-12-24T10:33:21Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-darwin-amd64-legacy-macos-10.13.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-darwin-amd64.tar.gz",
+      "size": 26630774,
+      "digest": "sha256:0fea8fbee8064e85f03685532d5b8dc10892ae100dbc2edd11a4e40aedd9df04",
+      "updated_at": "2026-12-24T10:33:21Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-darwin-amd64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-darwin-arm64.tar.gz",
+      "size": 24438132,
+      "digest": "sha256:d969e35162ff81b9a77559248b9e4c50af0f708569164c1a6e637d43bbd1dfed",
+      "updated_at": "2026-12-24T10:33:25Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-darwin-arm64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-386-glibc.tar.gz",
+      "size": 26350928,
+      "digest": "sha256:3470803e0b5b4dd62b2570f9d518a9eb3e4b63f8fadb90ec9aab66602ed62694",
+      "updated_at": "2026-12-24T10:33:23Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-386-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-386-musl.tar.gz",
+      "size": 26367407,
+      "digest": "sha256:708c9f9e29701cbe3cada1ce6c283ad640e96446902941f4cc668d3d64c8b4ee",
+      "updated_at": "2026-12-24T10:33:23Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-386-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-386-softfloat.tar.gz",
+      "size": 20754563,
+      "digest": "sha256:a0836ec9489bf1e37c5a266319385fdc83cf4a435a44e645267765dc274893f4",
+      "updated_at": "2026-12-24T10:33:25Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-386-softfloat.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-386.tar.gz",
+      "size": 20748629,
+      "digest": "sha256:ff6c7310b311220be909081f68643b9a053659f951f950f6cef06c9d9533b7a4",
+      "updated_at": "2026-12-24T10:33:25Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-386.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-amd64-glibc.tar.gz",
+      "size": 27325527,
+      "digest": "sha256:0bbf1a1aa2c100b5a7be9ca089b36cae26fe3c67b8cddf65161b87d0140a1e36",
+      "updated_at": "2026-12-24T10:33:27Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-amd64-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-amd64-musl.tar.gz",
+      "size": 27351167,
+      "digest": "sha256:7f934a85b5d2b86580131d3dd9825745ab0b3f15e5ef032a7d1eb2f176392b5d",
+      "updated_at": "2026-12-24T10:33:41Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-amd64-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-amd64.tar.gz",
+      "size": 26498624,
+      "digest": "sha256:740f5378fe1b4c31385755837ebfbd3a87aed2c70dbbd6fd43331202e7d0d340",
+      "updated_at": "2026-12-24T10:32:36Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-amd64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-arm64-glibc.tar.gz",
+      "size": 24854457,
+      "digest": "sha256:8fdf2bc5085b7b44c2f9002103b788b6e4869e615a7874458a00b1806ee3310d",
+      "updated_at": "2026-12-24T10:33:29Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-arm64-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-arm64-musl.tar.gz",
+      "size": 24891592,
+      "digest": "sha256:9edbbf22faa6b68d28495758fcde4e7ef0670410122b1f63ed68cd282cb531a8",
+      "updated_at": "2026-12-24T10:33:31Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-arm64-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-arm64.tar.gz",
+      "size": 24264603,
+      "digest": "sha256:e7d0ac9c8d62d5d60ea915da9a4746845fc98321df15bfa2206d92b1430e296d",
+      "updated_at": "2026-12-24T10:33:31Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-arm64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-armv5.tar.gz",
+      "size": 20404042,
+      "digest": "sha256:8a1e91c811cbba9e2c90a6a679319324766c67f78bf84a8349440582691a3f4a",
+      "updated_at": "2026-12-24T10:33:31Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-armv5.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-armv6.tar.gz",
+      "size": 20398807,
+      "digest": "sha256:a8e5e1d193f44d64d46863ba85c6f844df344ed0bb336ece683d239af2a279fd",
+      "updated_at": "2026-12-24T10:33:33Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-armv6.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-armv7-glibc.tar.gz",
+      "size": 25107731,
+      "digest": "sha256:68c0f0146ae3d798a79ec7127240c71ddb88e43bd08933e2bfd0ebcbf2c0413d",
+      "updated_at": "2026-12-24T10:33:48Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-armv7-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-armv7-musl.tar.gz",
+      "size": 25134799,
+      "digest": "sha256:7a8d5a0e640bb62370ae0ec0ec1bc642d37e38949a3bd2c8c526af78a6e58270",
+      "updated_at": "2026-12-24T10:33:34Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-armv7-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-armv7.tar.gz",
+      "size": 20371914,
+      "digest": "sha256:7778f9debf1c908af9815055f6415ba6ff107a5f0f0b23c7b5bf33914e5c1225",
+      "updated_at": "2026-12-24T10:33:35Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-armv7.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-loong64-glibc.tar.gz",
+      "size": 26247318,
+      "digest": "sha256:fcc1b1716b1a97d12566d428c2798f0fb1727031751a6522cf5440096b44397e",
+      "updated_at": "2026-12-24T10:33:37Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-loong64-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-loong64-musl.tar.gz",
+      "size": 26276959,
+      "digest": "sha256:54d143eab86a926f642c47e5bee13b965fb648754b05dd7a0d7db151bd4dd226",
+      "updated_at": "2026-12-24T10:33:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-loong64-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-loong64.tar.gz",
+      "size": 20893669,
+      "digest": "sha256:48fd8c3d694b3debf5891c3c00f7a3c978d1d468b81fff17d8e77a3ac5d38849",
+      "updated_at": "2026-12-24T10:33:39Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-loong64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mips-softfloat.tar.gz",
+      "size": 19844137,
+      "digest": "sha256:6af02f5b03dee8af80fb649cc819a7285f8390d6e3f8b0988b0770f732552022",
+      "updated_at": "2026-12-24T10:33:52Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mips-softfloat.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mips64-softfloat.tar.gz",
+      "size": 19226638,
+      "digest": "sha256:12868aa0b207912814b36f44bca4b015a0fd3739a3e6c546fe72122c855786cf",
+      "updated_at": "2026-12-24T10:33:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mips64-softfloat.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mips64le-glibc.tar.gz",
+      "size": 24639796,
+      "digest": "sha256:ef01eaad4de1e81f3ecbd357a631e6171e8f4bc6fcf38f077f135e821e15ab50",
+      "updated_at": "2026-12-24T10:33:43Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mips64le-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mips64le-softfloat.tar.gz",
+      "size": 18812724,
+      "digest": "sha256:ae2a75493faf71a6f359eff2c990c489d107ff711847a6d4fbe62eab9208ad23",
+      "updated_at": "2026-12-24T10:33:43Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mips64le-softfloat.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mips64le.tar.gz",
+      "size": 18806994,
+      "digest": "sha256:46b6ebbabdb5e377f9cc14a3fc7653064b5ed7b1f99b5d508f7f4cbf75405ed7",
+      "updated_at": "2026-12-24T10:33:44Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mips64le.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mipsle-glibc.tar.gz",
+      "size": 25752436,
+      "digest": "sha256:f6a76522179e2911b6fa3b565bc704b2141b925d2c93d281b5f90d95180f12c0",
+      "updated_at": "2026-12-24T10:33:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mipsle-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mipsle-softfloat-musl.tar.gz",
+      "size": 25767588,
+      "digest": "sha256:ec74b211d6ed9683c3934ce370d4b6eb9dcfba266931dd57ef039e0c4adbf6f3",
+      "updated_at": "2026-12-24T10:33:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mipsle-softfloat-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mipsle-softfloat.tar.gz",
+      "size": 19471839,
+      "digest": "sha256:1e243f87a033b6182997597e4cb2db55380528d2df8d2b1d7ef8cf24ff35bf02",
+      "updated_at": "2026-12-24T10:33:49Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mipsle-softfloat.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-mipsle.tar.gz",
+      "size": 19476159,
+      "digest": "sha256:112bcbe64c1b459ca3944e474d959d6c75a969ececdd085da99e3fdf6fee53b8",
+      "updated_at": "2026-12-24T10:34:00Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-mipsle.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-ppc64le.tar.gz",
+      "size": 19907162,
+      "digest": "sha256:5e0bafe767f74f546195e4827ab657ed0adf5294b78fc15140255ee92a3b83eb",
+      "updated_at": "2026-12-24T10:33:51Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-ppc64le.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-riscv64-glibc.tar.gz",
+      "size": 25537726,
+      "digest": "sha256:32ed6c0177d9c38b174bf75c9ce1e5597a590717c9ba5245851ed62ee8dbc6c6",
+      "updated_at": "2026-12-24T10:33:51Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-riscv64-glibc.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-riscv64-musl.tar.gz",
+      "size": 25567305,
+      "digest": "sha256:0ae0554cd380ee30a3dc59bd894f3350d913923a05e82c0ba95559a62aeb0f04",
+      "updated_at": "2026-12-24T10:33:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-riscv64-musl.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-riscv64.tar.gz",
+      "size": 20626113,
+      "digest": "sha256:76893fadc850172c897ef69e4353672dbcbf669c85e6ed954642a97eb550cee0",
+      "updated_at": "2026-12-24T10:33:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-riscv64.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-linux-s390x.tar.gz",
+      "size": 21473557,
+      "digest": "sha256:53809d4da095d8a7e7a054d2bd931efaae83d64a8f5e579cdbb55f447fa70c04",
+      "updated_at": "2026-12-24T10:33:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-linux-s390x.tar.gz"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-windows-386-legacy-windows-7.zip",
+      "size": 20938181,
+      "digest": "sha256:5838cd7de50ee2668567884e631d179116d5085eefdd66459e734b0dd0ac41c9",
+      "updated_at": "2026-12-24T10:34:02Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-386-legacy-windows-7.zip"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-windows-386.zip",
+      "size": 21518121,
+      "digest": "sha256:039ea404b8d46f69a23f3a533fffc93da96bb47b11d5834c1b5a665dd329d22f",
+      "updated_at": "2026-12-24T10:34:09Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-386.zip"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-windows-amd64-legacy-windows-7.zip",
+      "size": 21715172,
+      "digest": "sha256:25092db042ca8eae0f9f9557356f000468ab272706c4e9cc7687ac5069759d77",
+      "updated_at": "2026-12-24T10:33:55Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-amd64-legacy-windows-7.zip"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-windows-amd64.zip",
+      "size": 27641451,
+      "digest": "sha256:6e05b5df8eebfcaa2057d6f4e0cffabfee5794c312540819743e3849908e2374",
+      "updated_at": "2026-12-24T10:33:56Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-amd64.zip"
+    },
+    {
+      "name": "sing-box-1.15.0-beta.6-windows-arm64.zip",
+      "size": 24613390,
+      "digest": "sha256:2d33692e9d4cb15aa5037a04ffd953f3f0c17e9a9909f65483e5f2cffec01189",
+      "updated_at": "2026-12-24T10:33:57Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box-1.15.0-beta.6-windows-arm64.zip"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_aarch64.apk",
+      "size": 24764731,
+      "digest": "sha256:b2d2a1baf941c445f3ca2ff89c3d7ba6a66b470a6cc9919c098770a54be5d04c",
+      "updated_at": "2026-12-24T10:33:57Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_aarch64.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_aarch64.pkg.tar.zst",
+      "size": 24203921,
+      "digest": "sha256:2fe81359aed3ef9679da33780af1fde9df677d7ccd2bee56ff7a6660396dc4fe",
+      "updated_at": "2026-12-24T10:33:59Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_aarch64.pkg.tar.zst"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_aarch64.rpm",
+      "size": 24771791,
+      "digest": "sha256:028386537c8f1a7c3a4bec59ac05858009740e97f1e49be09cd2e9b8187f821b",
+      "updated_at": "2026-12-24T10:34:00Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_aarch64.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_amd64.deb",
+      "size": 27196176,
+      "digest": "sha256:8bc9cc421630a6e21a479b32d4b744c1393461741c323b8da9a672b99f659ec6",
+      "updated_at": "2026-12-24T10:34:15Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_amd64.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_arm64.deb",
+      "size": 24786688,
+      "digest": "sha256:7c7c2f0315c1dfe3456b6d767cda6760a7c7fcd2950ae2fd3b5abc4b2e927364",
+      "updated_at": "2026-12-24T10:34:05Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_arm64.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_armel.deb",
+      "size": 20253932,
+      "digest": "sha256:ff3f557b5b09bb8137bdd867fca7437f173fe9db56f311be61fea8a4db853ba0",
+      "updated_at": "2026-12-24T10:34:03Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armel.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_armhf.deb",
+      "size": 24985304,
+      "digest": "sha256:c57d056a64a59e5a66b1f6d6d51f23cb77ef4a2a0a15241207ab499c33e5ea7e",
+      "updated_at": "2026-12-24T10:34:04Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armhf.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_armv6hl.rpm",
+      "size": 20213104,
+      "digest": "sha256:48e70b4bb55d31a9d25a938810a46dd66a2e115651052ac78fad23ec05ba6a47",
+      "updated_at": "2026-12-24T10:34:07Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armv6hl.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_armv7.apk",
+      "size": 24939946,
+      "digest": "sha256:77f8b9d9eceeea5d190c7cc93b9974d70352ca9d8e806b1b94f2bd8c28d36ffa",
+      "updated_at": "2026-12-24T10:34:10Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armv7.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_armv7h.pkg.tar.zst",
+      "size": 24479483,
+      "digest": "sha256:98e7f14674619620b26d55073ad1bfbcccd6ebede2f25fc0ac2593a144f8a64d",
+      "updated_at": "2026-12-24T10:34:20Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armv7h.pkg.tar.zst"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_armv7hl.rpm",
+      "size": 24945288,
+      "digest": "sha256:f7b9a6d45aaa9d23a059feb01606c195f44bdd03a819a87aa44ff483cef7771c",
+      "updated_at": "2026-12-24T10:34:10Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_armv7hl.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_i386.deb",
+      "size": 26203682,
+      "digest": "sha256:2d609d124797a3153356925107b30bd91ace367e7243456f8f901f5162ba4a11",
+      "updated_at": "2026-12-24T10:34:12Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_i386.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_i386.rpm",
+      "size": 26150428,
+      "digest": "sha256:81371d57b32c136da191703a96c0198bfd1954f80a973a121dd29eb063cf0ccf",
+      "updated_at": "2026-12-24T10:34:26Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_i386.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_loongarch64.apk",
+      "size": 26088481,
+      "digest": "sha256:e66211f4c1da4c456b777f31a3182cda1bc4f4fe8c1624adae945c6184d1e053",
+      "updated_at": "2026-12-24T10:34:27Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_loongarch64.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_loongarch64.deb",
+      "size": 26142472,
+      "digest": "sha256:d7b742afe9ce4bd50ee1e9257a9e644b3db498af3128ff44db9729747ee497a5",
+      "updated_at": "2026-12-24T10:34:16Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_loongarch64.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_loongarch64.rpm",
+      "size": 26094538,
+      "digest": "sha256:0f73fe3a8f722be5b06cd28580464cef2dd63f57fd316a9cff2579cf8b69ed81",
+      "updated_at": "2026-12-24T10:34:32Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_loongarch64.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_mips64el.deb",
+      "size": 24461672,
+      "digest": "sha256:a97db578a05418446c24f70b2a0b0abc7407ac63b8617760d282f5085af3d5e2",
+      "updated_at": "2026-12-24T10:34:19Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_mips64el.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_mips64el.rpm",
+      "size": 24360523,
+      "digest": "sha256:acdf657bc18ab3503e723479cad28bef00d673a8bdb1e1755402ebb7a56f09f4",
+      "updated_at": "2026-12-24T10:34:21Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_mips64el.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_mipsel.deb",
+      "size": 25599668,
+      "digest": "sha256:8b4c4a3114cf4af76d1030458933dd6559a7cb1903511ecfe2bd2bfc44f0454b",
+      "updated_at": "2026-12-24T10:34:22Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_mipsel.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_mipsel.rpm",
+      "size": 25496101,
+      "digest": "sha256:e7564c0de31c7405edaa29fe304a0b9d0ea91ab2f25938a61e6289af565fc284",
+      "updated_at": "2026-12-24T10:34:25Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_mipsel.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_ppc64el.deb",
+      "size": 19795148,
+      "digest": "sha256:1f6b31cbc6aa7bd762164502665f1845389952e59f0887958e439c97588a8efe",
+      "updated_at": "2026-12-24T10:34:27Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_ppc64el.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_ppc64le.rpm",
+      "size": 19741545,
+      "digest": "sha256:1edd302e9e1fa96e808d271b4359b87aa27f7ab8c3b5192a2a299ad7659e47ad",
+      "updated_at": "2026-12-24T10:34:51Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_ppc64le.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_riscv64.apk",
+      "size": 25464835,
+      "digest": "sha256:c4e83375f1dc537529ad26ab264fe923a33afbd2fbcd8f41d51c471d693a5496",
+      "updated_at": "2026-12-24T10:34:54Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_riscv64.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_riscv64.deb",
+      "size": 25474226,
+      "digest": "sha256:2e8914929a02fd6216860080d9fd9eaa368ff7a44947910184a374615d384b4d",
+      "updated_at": "2026-12-24T10:34:56Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_riscv64.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_riscv64.rpm",
+      "size": 25469676,
+      "digest": "sha256:7d8b7990f6e1f64c4d8059360af96c88c7f29dc07d9ab0d70cf07e51447d7486",
+      "updated_at": "2026-12-24T10:35:11Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_riscv64.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_s390x.deb",
+      "size": 21155288,
+      "digest": "sha256:7012609cbd7f272ee98ea018a2125ecc0088d9aeb040c38db09c49268a2b1b76",
+      "updated_at": "2026-12-24T10:35:23Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_s390x.deb"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_s390x.rpm",
+      "size": 21100800,
+      "digest": "sha256:4a08087be1232c2194f3c953ce53d0ab099541dc1a734b3c96f4ed08d5d97c44",
+      "updated_at": "2026-12-24T10:35:09Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_s390x.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_x86.apk",
+      "size": 26143840,
+      "digest": "sha256:cec21a9eafc0892892781e051302884735f03e8e6345888b09be28515f8d92ff",
+      "updated_at": "2026-12-24T10:35:25Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_x86.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_x86_64.apk",
+      "size": 27141183,
+      "digest": "sha256:0de4a52fc65af98d2afbf556646b74df00dbac162d73027b5956debbd0adfc0d",
+      "updated_at": "2026-12-24T10:35:14Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_x86_64.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_x86_64.pkg.tar.zst",
+      "size": 26664045,
+      "digest": "sha256:014a71915a48280a011196b8ae9d23a613da68b0b58bc8646eaf8f455a9e7573",
+      "updated_at": "2026-12-24T10:35:16Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_x86_64.pkg.tar.zst"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_linux_x86_64.rpm",
+      "size": 27148466,
+      "digest": "sha256:b0d5fa3d4d6c694aab7d52dd1f0cd48e30fdf43c6a1ea2f711e0f95f966766c9",
+      "updated_at": "2026-12-24T10:35:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_linux_x86_64.rpm"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a53.apk",
+      "size": 24764391,
+      "digest": "sha256:d1422cbb28e997c19512701c43ff567cdbd4d20731dafbac098dc97a373aea86",
+      "updated_at": "2026-12-24T10:33:41Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a53.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a53.ipk",
+      "size": 24740456,
+      "digest": "sha256:3ac4f9c1f492e4011c1737f14122781224b0684b12dce25a8cbe2974eea5bfc3",
+      "updated_at": "2026-12-24T10:35:00Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a53.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a72.apk",
+      "size": 24764393,
+      "digest": "sha256:c05d5115a9178c5e409fd8b4b603564345abbda82c6c03a8b51c381804531b86",
+      "updated_at": "2026-12-24T10:34:29Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a72.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a72.ipk",
+      "size": 24740455,
+      "digest": "sha256:7e32e353795a2992cf206304c03588fe456e941831ae084a41633f72124070c1",
+      "updated_at": "2026-12-24T10:34:29Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a72.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a76.apk",
+      "size": 24764394,
+      "digest": "sha256:a0506ebea8ce7750b154bbea36c9e929c05166c2d929e609207f011b390794c8",
+      "updated_at": "2026-12-24T10:34:30Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a76.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a76.ipk",
+      "size": 24740453,
+      "digest": "sha256:3a6f3c95947c04a74063869e2298ae260d405dc92fd2aa5014d9548e4759d9ca",
+      "updated_at": "2026-12-24T10:34:30Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_cortex-a76.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_generic.apk",
+      "size": 24764397,
+      "digest": "sha256:24abe2b7343bad49d0bab70089895eb245a8d632a769bf349c68f4dcb88ef79a",
+      "updated_at": "2026-12-24T10:34:31Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_generic.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_aarch64_generic.ipk",
+      "size": 24740451,
+      "digest": "sha256:40c2995e553f4979e7e6b745840bb547dd1041f9ef36eb06fcf8cb0ba20f4c5f",
+      "updated_at": "2026-12-24T10:34:34Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_aarch64_generic.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_arm1176jzf-s_vfp.apk",
+      "size": 20207573,
+      "digest": "sha256:6835f44923d9dedb0375a28b532137f36e906284ef243434f64a5e236e288dd1",
+      "updated_at": "2026-12-24T10:34:32Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_arm1176jzf-s_vfp.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_arm1176jzf-s_vfp.ipk",
+      "size": 20229487,
+      "digest": "sha256:c618a4f26a6b935cc13a5578909cd9b0411f207aadd1e6cd475fbf7300e0f712",
+      "updated_at": "2026-12-24T10:34:32Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_arm1176jzf-s_vfp.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_arm926ej-s.apk",
+      "size": 20215230,
+      "digest": "sha256:5b2ae8a6f0b782d551e90ff0a7e39d018cb9b8c5704fd4cf2ad3ac3c65d23b5b",
+      "updated_at": "2026-12-24T10:34:44Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_arm926ej-s.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_arm926ej-s.ipk",
+      "size": 20236251,
+      "digest": "sha256:99cbb5ebf07fb9a0b5996c0b7589967e1193e9f5f58d5287f48ad4ce90a571a7",
+      "updated_at": "2026-12-24T10:34:33Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_arm926ej-s.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a15_neon-vfpv4.apk",
+      "size": 24939693,
+      "digest": "sha256:8ad019192419653946416aea1ef3dcb57bef6d157b570c518b4460d03006659c",
+      "updated_at": "2026-12-24T10:34:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a15_neon-vfpv4.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
+      "size": 24958866,
+      "digest": "sha256:a1b14ed2608a0add8d518537c3a014973f8c547326bcb077204717e909dc2758",
+      "updated_at": "2026-12-24T10:34:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a15_neon-vfpv4.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a5_vfpv4.apk",
+      "size": 24939681,
+      "digest": "sha256:a8a74da1a447cffe7f55a9e923a85bc26f848ed82d0c0385aff6c4bde44d282e",
+      "updated_at": "2026-12-24T10:34:36Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a5_vfpv4.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a5_vfpv4.ipk",
+      "size": 24958863,
+      "digest": "sha256:fc8acc02ee46eba9ea34235d45e297b016e4ce807881790940e82cbbb248ec71",
+      "updated_at": "2026-12-24T10:34:36Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a5_vfpv4.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7.apk",
+      "size": 20215227,
+      "digest": "sha256:113769bcc7e81bd4d71d2271b76a78a764f9b0e1e47a64f61dee8e22a8c39240",
+      "updated_at": "2026-12-24T10:34:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7.ipk",
+      "size": 20236251,
+      "digest": "sha256:6221fc7584c1d2cb81d815f4048f2b515a6483585fbf9753c065202e3f2f5931",
+      "updated_at": "2026-12-24T10:34:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_neon-vfpv4.apk",
+      "size": 24939693,
+      "digest": "sha256:57a74272c2aa3c4636b1d233354a0a17bce17e368db73499760b50ec81358352",
+      "updated_at": "2026-12-24T10:34:56Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_neon-vfpv4.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
+      "size": 24958861,
+      "digest": "sha256:798d5a6f783002c202bc7dc8d4919e29e2cac4347152fcb3763c06cddc72cb02",
+      "updated_at": "2026-12-24T10:34:53Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_neon-vfpv4.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_vfpv4.apk",
+      "size": 24939675,
+      "digest": "sha256:ba523abdc94d9027d2463863d11c2be8010a607db3a93257e1a43f3cae01d7a9",
+      "updated_at": "2026-12-24T10:34:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_vfpv4.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_vfpv4.ipk",
+      "size": 24958863,
+      "digest": "sha256:a3526f17d66eecd27264a9c6b7fbe0c3f49bc12d85b38f02d455ce1b77afb4d1",
+      "updated_at": "2026-12-24T10:34:50Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a7_vfpv4.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a8_vfpv3.apk",
+      "size": 24939674,
+      "digest": "sha256:70fcf331eb1fc61ceca282b9013ba96fa89eba124919f8db8ae01444476f6c5e",
+      "updated_at": "2026-12-24T10:35:01Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a8_vfpv3.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a8_vfpv3.ipk",
+      "size": 24958863,
+      "digest": "sha256:ab63f600410d48ef8d5d6ff5273e579632f1550c72757ec164a9f502feb8bccf",
+      "updated_at": "2026-12-24T10:35:04Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a8_vfpv3.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9.apk",
+      "size": 20215226,
+      "digest": "sha256:cacc7e896306489b3de688697cafbf2a6774229f5a5dc027754a16792e93ef28",
+      "updated_at": "2026-12-24T10:34:55Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9.ipk",
+      "size": 20236252,
+      "digest": "sha256:ea5ce682d4dfa89965c9e75595437108ac193e7948cc477b92fbd23d129776f7",
+      "updated_at": "2026-12-24T10:34:59Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_neon.apk",
+      "size": 24939695,
+      "digest": "sha256:fffba8062220cc89bea048369c03f523322341259072ce87bbf7b519f9b2cc23",
+      "updated_at": "2026-12-24T10:34:58Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_neon.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_neon.ipk",
+      "size": 24958863,
+      "digest": "sha256:83a039f3951f4759f3e2610033a92253a57b2d011e0b27e0beedf4852b1e69a6",
+      "updated_at": "2026-12-24T10:35:02Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_neon.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_vfpv3-d16.apk",
+      "size": 24939695,
+      "digest": "sha256:db66ebbf469b508db515d509111b7d009cb0d2d495ebbf2d0851ba0cd1cb3dd7",
+      "updated_at": "2026-12-24T10:35:18Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_vfpv3-d16.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
+      "size": 24958865,
+      "digest": "sha256:5f8ae92b527501cd15836381c3ee388ad3d1f2bc534044e6956c0e550c323488",
+      "updated_at": "2026-12-24T10:35:08Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_cortex-a9_vfpv3-d16.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_fa526.apk",
+      "size": 20215229,
+      "digest": "sha256:09b53ad61d04764dc0d0292e455deaf1269fed9d3408ae69fcce91167a98df17",
+      "updated_at": "2026-12-24T10:35:29Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_fa526.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_fa526.ipk",
+      "size": 20236249,
+      "digest": "sha256:6a87d0434ffd8065f6aabd1b6a86a10db43b85bacd01f129415ded34d72102ab",
+      "updated_at": "2026-12-24T10:35:31Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_fa526.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_xscale.apk",
+      "size": 20215226,
+      "digest": "sha256:076b86f2d67499f4eb60e28a2bb69d4d4cf0d53993f9b40036a5c363c700fd14",
+      "updated_at": "2026-12-24T10:34:27Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_xscale.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_arm_xscale.ipk",
+      "size": 20236254,
+      "digest": "sha256:562ed677bdcdb8c66445af77d677823394fdeb273a26bb0f67e04eca3747bf7e",
+      "updated_at": "2026-12-24T10:35:02Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_arm_xscale.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_i386_pentium-mmx.apk",
+      "size": 20545078,
+      "digest": "sha256:d3a496c841d468ed8dc82805500555cf14fdca358d757f62e85c617b8a892df4",
+      "updated_at": "2026-12-24T10:35:03Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_i386_pentium-mmx.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_i386_pentium-mmx.ipk",
+      "size": 20588868,
+      "digest": "sha256:268765d1e71d22e7ad58d13eae5fdde3ae2809b0e03399f912de971ac017777b",
+      "updated_at": "2026-12-24T10:35:04Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_i386_pentium-mmx.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_i386_pentium4.apk",
+      "size": 26143559,
+      "digest": "sha256:04b2d95442d8b802498142009bf5ee29bee4f3930fa8d32405ff6c8c08e0c672",
+      "updated_at": "2026-12-24T10:35:19Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_i386_pentium4.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_i386_pentium4.ipk",
+      "size": 26183260,
+      "digest": "sha256:ab1a887fa24ea33abffa560aa1684fb7b1b7d79fb01d9fad540e46ea97062ec5",
+      "updated_at": "2026-12-24T10:35:06Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_i386_pentium4.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_loongarch64_generic.apk",
+      "size": 26088114,
+      "digest": "sha256:f9ae96a6050a27069ea3d32f8478f6d30307964404f084240da5819b71d43745",
+      "updated_at": "2026-12-24T10:35:36Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_loongarch64_generic.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_loongarch64_generic.ipk",
+      "size": 26039852,
+      "digest": "sha256:9000c0a88646c6d1fcb1ad8a8fbcdd4c770065bfd2850aa5a00a91c5524d7320",
+      "updated_at": "2026-12-24T10:35:33Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_loongarch64_generic.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips64el_mips64r2.apk",
+      "size": 18580811,
+      "digest": "sha256:8f8b5afdfe07af7fa287cf899c3bea484c7d3732259c00365efda6b3ef37ed56",
+      "updated_at": "2026-12-24T10:35:39Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips64el_mips64r2.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips64el_mips64r2.ipk",
+      "size": 18618664,
+      "digest": "sha256:97e6293f42e12d5c5b700acbf5574c0cfdf8c01bb5c08c3411191a8463f613b3",
+      "updated_at": "2026-12-24T10:35:54Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips64el_mips64r2.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips64_mips64r2.apk",
+      "size": 18765516,
+      "digest": "sha256:b38afddaefdb1fb62766c2b82e34d5c5017c8a51a65fd8d35d868755bffc99ce",
+      "updated_at": "2026-12-24T10:35:34Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips64_mips64r2.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips64_mips64r2.ipk",
+      "size": 18774365,
+      "digest": "sha256:ce9cb91edcc326e40c2ea3cf4021017dc5fa5665c1844fcbf8327f99d3b011e0",
+      "updated_at": "2026-12-24T10:35:35Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips64_mips64r2.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips64_octeonplus.apk",
+      "size": 18765545,
+      "digest": "sha256:a1d2ac3893e6f6364f5f982b161d6197461b598c6eb417fd9d3300f69f68854e",
+      "updated_at": "2026-12-24T10:35:36Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips64_octeonplus.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips64_octeonplus.ipk",
+      "size": 18774373,
+      "digest": "sha256:3f72c15e122bd013d558053fd65b5decef61fcde79552f6a43d0ed3b3f5e190c",
+      "updated_at": "2026-12-24T10:35:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips64_octeonplus.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_24kc.apk",
+      "size": 25492214,
+      "digest": "sha256:f85b0803062f13e244b605f0b0fad1fc528a04e8579528341d7541f8373db5b6",
+      "updated_at": "2026-12-24T10:35:38Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_24kc.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_24kc.ipk",
+      "size": 25565928,
+      "digest": "sha256:3771f895cf708bbe5f431622c7b31a28091a7a0631003fd3bd9d934c98e2d4c3",
+      "updated_at": "2026-12-24T10:35:40Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_24kc.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_24kc_24kf.apk",
+      "size": 19255947,
+      "digest": "sha256:cc472f821819336385dc3394c5282ec7857825d6cf59879f37b5d4a6781eb20b",
+      "updated_at": "2026-12-24T10:35:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_24kc_24kf.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_24kc_24kf.ipk",
+      "size": 19307746,
+      "digest": "sha256:dc9fed7406008d1622561ec5829979fb25f036c5717a377ee5ee51a4abe85b9f",
+      "updated_at": "2026-12-24T10:35:51Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_24kc_24kf.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_74kc.apk",
+      "size": 25492213,
+      "digest": "sha256:4cba3ebf9456aa88bf6f81953dbbc7ce091618c725feb128e370fae58e5a0f8b",
+      "updated_at": "2026-12-24T10:36:07Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_74kc.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_74kc.ipk",
+      "size": 25565934,
+      "digest": "sha256:c4e7a584f4416b4c20e30c13b6d20120297ebcd431bac6785f9491d7ee7e871a",
+      "updated_at": "2026-12-24T10:35:55Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_74kc.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_mips32.apk",
+      "size": 25492212,
+      "digest": "sha256:00874ea8b0c334bf22cacd620432515d7580b717c1d328866bea4dbd3cf4f74e",
+      "updated_at": "2026-12-24T10:35:43Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_mips32.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mipsel_mips32.ipk",
+      "size": 25565940,
+      "digest": "sha256:342aaf6b37c2c2d6b2cbf777083daff4181b4b5058fdbe9d19c0aa997c477d4a",
+      "updated_at": "2026-12-24T10:35:46Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mipsel_mips32.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips_24kc.apk",
+      "size": 19415679,
+      "digest": "sha256:525a51d218e09e55e084269f7b7dc4b82d6cca74284175887ca97f229902d5fa",
+      "updated_at": "2026-12-24T10:35:52Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips_24kc.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips_24kc.ipk",
+      "size": 19456106,
+      "digest": "sha256:976d78c622e867c585290d9a44fc56cfb9479addf2b4784589c01999dfa86326",
+      "updated_at": "2026-12-24T10:35:44Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips_24kc.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips_4kec.apk",
+      "size": 19415679,
+      "digest": "sha256:9761ad05cfb6277ba4d63eed0bc44f761f2aafa372b8d92259b7054842018152",
+      "updated_at": "2026-12-24T10:35:41Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips_4kec.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips_4kec.ipk",
+      "size": 19456109,
+      "digest": "sha256:8ba6750c976603e1c8c8affd69043e18c7602dbe0b147cef7a17ab72cf8cc27f",
+      "updated_at": "2026-12-24T10:35:44Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips_4kec.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips_mips32.apk",
+      "size": 19415661,
+      "digest": "sha256:2981a7e4986681f26b1ca553e25271336d78936bca55b9ef493133bab54c0285",
+      "updated_at": "2026-12-24T10:35:31Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips_mips32.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_mips_mips32.ipk",
+      "size": 19456109,
+      "digest": "sha256:d14ad915f36ca16760885f8e798f227fe7a13da52161cfa19e77877ef37c323a",
+      "updated_at": "2026-12-24T10:35:37Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_mips_mips32.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_riscv64_generic.apk",
+      "size": 25464538,
+      "digest": "sha256:56bb1626eea6858ccc11eb27150ae5394568941cc5914def9b98c3ddc66a24b2",
+      "updated_at": "2026-12-24T10:35:48Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_riscv64_generic.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_riscv64_generic.ipk",
+      "size": 25406549,
+      "digest": "sha256:d4d3212d97a9db7cf9fefa139d4d07d0fdf6b8a7be957cb75b45e40c0f23dccb",
+      "updated_at": "2026-12-24T10:35:48Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_riscv64_generic.ipk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_x86_64.apk",
+      "size": 27140880,
+      "digest": "sha256:3e43903cbb0a3224a2008221facb79e38739ab4a7e54e6516164a5b43087a7e4",
+      "updated_at": "2026-12-24T10:36:01Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_x86_64.apk"
+    },
+    {
+      "name": "sing-box_1.15.0-beta.6_openwrt_x86_64.ipk",
+      "size": 27155047,
+      "digest": "sha256:cf44aa7ad9ee682042f7567b29bfcde09f42f16cd852ebda4e4f2744a1509423",
+      "updated_at": "2026-12-24T10:32:36Z",
+      "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.15.0-beta.6/sing-box_1.15.0-beta.6_openwrt_x86_64.ipk"
+    }
+  ]
+}
