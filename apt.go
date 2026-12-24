@@ -16,7 +16,7 @@ func buildAPT(ctx context.Context, releases []*Release, signer *signer, now time
 	packages := make(map[string]*bytes.Buffer)
 	for _, release := range releases {
 		assets, controls, err := readAssets(ctx, release, func(name string) bool {
-			return strings.HasPrefix(name, "sing-box_") && strings.Contains(name, "_linux_") && strings.HasSuffix(name, ".deb")
+			return isLinuxPackage(name, ".deb")
 		}, readDeb)
 		if err != nil {
 			return err
@@ -51,7 +51,7 @@ func buildAPT(ctx context.Context, releases []*Release, signer *signer, now time
 	if err != nil {
 		return err
 	}
-	signature, err := signer.Detach(index)
+	signature, err := signer.DetachArmored(index)
 	if err != nil {
 		return err
 	}

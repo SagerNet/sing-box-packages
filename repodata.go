@@ -173,7 +173,7 @@ func buildRPM(ctx context.Context, releases []*Release, signer *signer, now time
 	other := otherMetadata{Namespace: otherNamespace}
 	for _, release := range releases {
 		assets, packages, err := readAssets(ctx, release, func(name string) bool {
-			return strings.HasPrefix(name, "sing-box_") && strings.Contains(name, "_linux_") && strings.HasSuffix(name, ".rpm")
+			return isLinuxPackage(name, ".rpm")
 		}, readRPM)
 		if err != nil {
 			return err
@@ -215,7 +215,7 @@ func buildRPM(ctx context.Context, releases []*Release, signer *signer, now time
 	if err != nil {
 		return err
 	}
-	signature, err := signer.Detach(content)
+	signature, err := signer.DetachArmored(content)
 	if err != nil {
 		return err
 	}

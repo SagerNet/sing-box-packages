@@ -5,6 +5,7 @@ import (
 	"log"
 	"os"
 	"path/filepath"
+	"strings"
 	"time"
 
 	E "github.com/sagernet/sing/common/exceptions"
@@ -49,6 +50,10 @@ func build(ctx context.Context) error {
 	if err != nil {
 		return E.Cause(err, "build RPM repository")
 	}
+	err = buildPacman(ctx, []*Release{stable, testing}, signer, now)
+	if err != nil {
+		return E.Cause(err, "build pacman repository")
+	}
 	for _, channel := range []struct {
 		name      string
 		directory string
@@ -69,9 +74,14 @@ func build(ctx context.Context) error {
 	return nil
 }
 
-// Prereleases up to 1.15.0-beta.5 were packaged under the stable name.
+func isLinuxPackage(name string, extension string) bool {
+	return (strings.HasPrefix(name, "sing-box_") && strings.Contains(name, "_linux_") || strings.HasPrefix(name, "SFL-")) &&
+		strings.HasSuffix(name, extension)
+}
+
+// Prereleases up to 1.15.0-beta.5 were packaged under the stable names.
 func isPublished(release *Release, packageName string) bool {
-	return !release.Prerelease || packageName != "sing-box"
+	return !release.Prerelease || packageName != "sing-box" && packageName != "sfl"
 }
 
 func writeFile(name string, content []byte) error {
