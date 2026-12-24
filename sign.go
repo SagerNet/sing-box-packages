@@ -26,6 +26,12 @@ func newSigner(key string, passphrase string) (*signer, error) {
 
 func (s *signer) Detach(message []byte) ([]byte, error) {
 	var output bytes.Buffer
+	err := openpgp.DetachSign(&output, s.entity, bytes.NewReader(message), nil)
+	return output.Bytes(), err
+}
+
+func (s *signer) DetachArmored(message []byte) ([]byte, error) {
+	var output bytes.Buffer
 	err := openpgp.ArmoredDetachSign(&output, s.entity, bytes.NewReader(message), nil)
 	return output.Bytes(), err
 }
