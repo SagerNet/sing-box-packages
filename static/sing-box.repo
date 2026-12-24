@@ -1,0 +1,7 @@
+[sing-box]
+name=sing-box
+baseurl=https://packages.sagernet.org/rpm/
+enabled=1
+repo_gpgcheck=1
+gpgcheck=1
+gpgkey=https://packages.sagernet.org/gpg.key
