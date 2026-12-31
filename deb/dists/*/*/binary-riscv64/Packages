@@ -1,0 +1,36 @@
+Package: sing-box
+Version: 1.14.13
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: riscv64
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 73229
+Conflicts: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Filename: pool/v1.14.13/sing-box_1.14.13_linux_riscv64.deb
+Size: 28920830
+SHA256: 177f736a552c3b7e0e1df6af0c4ca36ef8bac830f95eb9b36f4dbc5ae46c9de1
+
+Package: sing-box-testing
+Version: 1.15.0~beta.8
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: riscv64
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 64102
+Conflicts: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Filename: pool/v1.15.0-beta.8/sing-box_1.15.0-beta.8_linux_riscv64.deb
+Size: 26492094
+SHA256: de63c0bf379da65b55800866f1373938cf3fd8f1601522892abe2d46fb72ad83
+

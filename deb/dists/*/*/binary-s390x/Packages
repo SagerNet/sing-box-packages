@@ -1,0 +1,36 @@
+Package: sing-box
+Version: 1.14.13
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: s390x
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 73019
+Conflicts: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Filename: pool/v1.14.13/sing-box_1.14.13_linux_s390x.deb
+Size: 24923886
+SHA256: 35b020a972c2851ec2478b9e4d80e633a0e7b431fcde99c9d4107f2df9894c33
+
+Package: sing-box-testing
+Version: 1.15.0~beta.8
+License: GPL-3.0-or-later
+Vendor: SagerNet
+Architecture: s390x
+Maintainer: nekohasekai <contact-git@sekai.icu>
+Installed-Size: 63649
+Conflicts: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Section: net
+Priority: optional
+Homepage: https://sing-box.sagernet.org/
+Description: The universal proxy platform.
+Bug: https://github.com/SagerNet/sing-box/issues
+Replaces: sing-box, sing-box-beta, sing-box-testing, sing-box-oldstable
+Filename: pool/v1.15.0-beta.8/sing-box_1.15.0-beta.8_linux_s390x.deb
+Size: 22154526
+SHA256: 260563711c875126f83d0135979a7da9882390f390c3e3bbab8f6e37910b72f1
+

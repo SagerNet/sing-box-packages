@@ -1,0 +1,18 @@
+Origin: sagernet_apt_fury_io
+Label: sagernet_apt_fury_io
+Codename: *
+Architectures: amd64 arm64 armel armhf i386 loongarch64 mips64el mipsel ppc64el riscv64 s390x
+Components: *
+Date: Thu, 31 Dec 2026 11:16:43 +0000
+SHA256:
+ 0a83a0cb9ffb62064d48ddea632ccddcc3f3121846ceeef9620a3ae43cda20f6 2850 */binary-amd64/Packages
+ 18984d474a2121fe47dbb911353949757ad897dafeb70b64edaafd0b2e450644 2850 */binary-arm64/Packages
+ b2d441eb250890afe7c54b46c208e871f5cd4bddec5a28e3fc14a72579904b3d 1274 */binary-armel/Packages
+ 3c05e6df92ebc6e001e0058e73e13e88f3a940bec576b01711c852ee77d9c058 1274 */binary-armhf/Packages
+ 8e33b295f437f4f57cc315657d34a4a00119b3487779b8db280a6db0d3d683a9 1270 */binary-i386/Packages
+ 29455dc8cd9c2b7e9cdcebf2744d8aedcbe3a8e787a17fb4f4a5aeb3861b29ff 1298 */binary-loongarch64/Packages
+ b61586dc77664f1eb1eb203b9fa224f3256d40a4ccbcad811a20e5b6170e0d72 1286 */binary-mips64el/Packages
+ 6284793c13367a70fc0f77969393fdbe64a624279fbb784363bb7a9024ec93bf 1278 */binary-mipsel/Packages
+ 383bfa521e96a0b5c098e427503ffc04e8924b7425b13851552cabac77c28c96 1282 */binary-ppc64el/Packages
+ de87a1d720644b0c558d04a2c37db7b5d78d7f813cd76bd0bede1e4eaca11d39 1282 */binary-riscv64/Packages
+ 14ca776ee4b90b8d22e6f783b1550570f480f8eab6bc8cc52cbab737f1941927 1274 */binary-s390x/Packages
